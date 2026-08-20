@@ -35,11 +35,12 @@
             // 
             // textBox1
             // 
+            textBox1.Enabled = false;
             textBox1.Location = new Point(122, 64);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(159, 23);
             textBox1.TabIndex = 0;
-            textBox1.Text = "Ingrese fecha de necimiento:";
+            textBox1.Text = "Ingrese año de necimiento:";
             // 
             // button1
             // 

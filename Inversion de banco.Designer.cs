@@ -33,10 +33,12 @@
             textBox3 = new TextBox();
             textBox4 = new TextBox();
             checkedListBox1 = new CheckedListBox();
+            textBox5 = new TextBox();
             SuspendLayout();
             // 
             // textBox1
             // 
+            textBox1.Enabled = false;
             textBox1.Location = new Point(180, 12);
             textBox1.Multiline = true;
             textBox1.Name = "textBox1";
@@ -49,7 +51,8 @@
             // 
             // textBox2
             // 
-            textBox2.Location = new Point(113, 105);
+            textBox2.Enabled = false;
+            textBox2.Location = new Point(146, 103);
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(56, 23);
             textBox2.TabIndex = 1;
@@ -77,6 +80,16 @@
             checkedListBox1.Name = "checkedListBox1";
             checkedListBox1.Size = new Size(214, 22);
             checkedListBox1.TabIndex = 4;
+            checkedListBox1.SelectedIndexChanged += checkedListBox1_SelectedIndexChanged;
+            // 
+            // textBox5
+            // 
+            textBox5.Enabled = false;
+            textBox5.Location = new Point(135, 144);
+            textBox5.Name = "textBox5";
+            textBox5.Size = new Size(67, 23);
+            textBox5.TabIndex = 5;
+            textBox5.Text = "Porcentaje:";
             // 
             // Inversion_de_banco
             // 
@@ -84,6 +97,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.Highlight;
             ClientSize = new Size(800, 450);
+            Controls.Add(textBox5);
             Controls.Add(checkedListBox1);
             Controls.Add(textBox4);
             Controls.Add(textBox3);
@@ -103,5 +117,6 @@
         private TextBox textBox3;
         private TextBox textBox4;
         private CheckedListBox checkedListBox1;
+        private TextBox textBox5;
     }
 }
