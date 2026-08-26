@@ -34,6 +34,7 @@
             textBox4 = new TextBox();
             checkedListBox1 = new CheckedListBox();
             textBox5 = new TextBox();
+            btncalcular = new Button();
             SuspendLayout();
             // 
             // textBox1
@@ -91,12 +92,22 @@
             textBox5.TabIndex = 5;
             textBox5.Text = "Porcentaje:";
             // 
+            // btncalcular
+            // 
+            btncalcular.Location = new Point(262, 244);
+            btncalcular.Name = "btncalcular";
+            btncalcular.Size = new Size(142, 41);
+            btncalcular.TabIndex = 6;
+            btncalcular.Text = "Simular inversion";
+            btncalcular.UseVisualStyleBackColor = true;
+            // 
             // Inversion_de_banco
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.Highlight;
             ClientSize = new Size(800, 450);
+            Controls.Add(btncalcular);
             Controls.Add(textBox5);
             Controls.Add(checkedListBox1);
             Controls.Add(textBox4);
@@ -118,5 +129,6 @@
         private TextBox textBox4;
         private CheckedListBox checkedListBox1;
         private TextBox textBox5;
+        private Button btncalcular;
     }
 }
